@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5 pt-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="text-center mb-5">
+                <h1 class="display-4 mb-4">About Me</h1>
+                <p class="lead text-muted">
+                    Python Developer passionate about clean code and innovative solutions
+                </p>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-md-4 text-center mb-4">
+                    <img src="{{ url_for('static', filename='img/profile.png') }}" 
+                         alt="Awais Syed" class="img-fluid rounded-circle mb-3" style="width: 200px; height: 200px; object-fit: cover;">
+                </div>
+                <div class="col-md-8">
+                    <h3 class="mb-3">Hello! I'm Awais Syed</h3>
+                    <p class="mb-4">
+                        I'm a dedicated Python developer with a passion for creating efficient, 
+                        scalable solutions. With experience in web development, data analysis, 
+                        and automation, I enjoy tackling complex challenges and turning ideas into reality.
+                    </p>
+                    <p class="mb-4">
+                        My journey in programming started with curiosity about how things work, 
+                        and has evolved into a career focused on building applications that make 
+                        a meaningful impact. I believe in writing clean, maintainable code and 
+                        following best practices in software development.
+                    </p>
+                    <a href="{{ url_for('resume') }}" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-graduation-cap text-primary me-2"></i>
+                                Education
+                            </h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <strong>Bachelor's in Computer Science</strong><br>
+                                    <small class="text-muted">Kakatiya Institute of Technology and Science, 2023-2026</small>
+                                </li>
+                                <li>
+                                    <strong>Python Programming Certification</strong><br>
+                                    <small class="text-muted">Online Platform, 2025</small>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-briefcase text-success me-2"></i>
+                                Experience
+                            </h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <strong>Junior Python Developer</strong><br>
+                                    <small class="text-muted">Tech Company, 2024-Present</small>
+                                </li>
+                                <li>
+                                    <strong>Freelance Developer</strong><br>
+                                    <small class="text-muted">Various Clients, 2023-2024</small>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

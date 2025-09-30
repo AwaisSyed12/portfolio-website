@@ -1,0 +1,16 @@
+# Core Flask framework
+Flask>=2.3.0               # Web framework for building applications
+Werkzeug>=2.3.0            # WSGI utility library for Flask
+
+# Form handling and validation
+Flask-WTF>=1.1.0           # Flask integration with WTForms
+WTForms>=3.0.0             # Forms validation and rendering library
+email-validator>=2.0.0     # Email validation for WTForms
+
+# Optional enhancements
+# Flask-Mail>=0.9.1        # Email sending functionality
+# Flask-Login>=0.6.0       # User session management
+# Flask-SQLAlchemy>=3.0.0  # Database ORM integration
+
+# Development tools
+python-dotenv>=1.0.0       # Environment variables management

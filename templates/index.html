@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-white">
+    <div class="hero-overlay">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4">
+                            Hi, I'm <span class="text-primary">Awais Syed</span>
+                        </h1>
+                        <h2 class="h4 mb-4">Python Developer & Data Enthusiast</h2>
+                        <p class="lead mb-5">
+                            Passionate about creating efficient solutions through clean code. 
+                            Specialized in web development, data analysis, and automation.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="{{ url_for('projects') }}" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-briefcase"></i> View Projects
+                            </a>
+                            <a href="{{ url_for('contact') }}" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-envelope"></i> Get In Touch
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="{{ url_for('static', filename='img/profile.png') }}" 
+                             alt="Awais Syed" class="img-fluid rounded-circle profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Preview Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="display-5 mb-4">About Me</h2>
+                <p class="lead text-muted mb-4">
+                    I'm a dedicated Python developer with experience in web development, 
+                    data analysis, and automation. I enjoy solving complex problems and 
+                    building applications that make a difference.
+                </p>
+                <a href="{{ url_for('about') }}" class="btn btn-outline-primary">
+                    Learn More About Me <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Preview Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5">Core Skills</h2>
+                <p class="lead text-muted">Technologies and tools I work with</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="skill-card text-center p-4">
+                    <i class="fab fa-python fa-3x text-primary mb-3"></i>
+                    <h5>Python</h5>
+                    <p class="text-muted">Core programming language for development</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="skill-card text-center p-4">
+                    <i class="fas fa-server fa-3x text-success mb-3"></i>
+                    <h5>Flask</h5>
+                    <p class="text-muted">Web framework for building applications</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="skill-card text-center p-4">
+                    <i class="fas fa-chart-bar fa-3x text-info mb-3"></i>
+                    <h5>Data Analysis</h5>
+                    <p class="text-muted">Pandas, NumPy, and visualization</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="skill-card text-center p-4">
+                    <i class="fab fa-git-alt fa-3x text-warning mb-3"></i>
+                    <h5>Version Control</h5>
+                    <p class="text-muted">Git and GitHub for collaboration</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center">
+            <a href="{{ url_for('skills') }}" class="btn btn-primary">
+                View All Skills <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Recent Projects Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5">Recent Projects</h2>
+                <p class="lead text-muted">Some of my latest work</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Flask REST API</h5>
+                        <p class="card-text">
+                            Complete user management API with CRUD operations, 
+                            data validation, and comprehensive testing.
+                        </p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary me-1">Flask</span>
+                            <span class="badge bg-secondary me-1">REST API</span>
+                            <span class="badge bg-success">Testing</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Data Analysis Project</h5>
+                        <p class="card-text">
+                            Comprehensive sales data analysis using Pandas 
+                            with interactive visualizations and insights.
+                        </p>
+                        <div class="mb-3">
+                            <span class="badge bg-info me-1">Pandas</span>
+                            <span class="badge bg-warning me-1">Matplotlib</span>
+                            <span class="badge bg-dark">Jupyter</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Scraper</h5>
+                        <p class="card-text">
+                            Ethical news headlines scraper with robots.txt compliance 
+                            and rate limiting for responsible data collection.
+                        </p>
+                        <div class="mb-3">
+                            <span class="badge bg-success me-1">BeautifulSoup</span>
+                            <span class="badge bg-primary me-1">Requests</span>
+                            <span class="badge bg-secondary">Ethics</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center">
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">
+                View All Projects <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="display-5 mb-4">Let's Work Together</h2>
+                <p class="lead mb-4">
+                    I'm always interested in new opportunities and exciting projects. 
+                    Let's discuss how we can collaborate!
+                </p>
+                <a href="{{ url_for('contact') }}" class="btn btn-light btn-lg">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
